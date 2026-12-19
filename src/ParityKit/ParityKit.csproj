@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <Version>1.0.0</Version>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>ParityKit</PackageId>
+    <Title>ParityKit</Title>
+    <Authors>Joel Christner</Authors>
+    <Copyright>(c)2026 Joel Christner</Copyright>
+    <Description>Reed-Solomon erasure coding and forward error correction for .NET. Recover lost shards of files, objects, and streams, and correct damaged bytes in short messages. Vectorized for x64 and Arm64, native AOT compatible, no dependencies.</Description>
+    <PackageTags>reed-solomon;erasure-coding;erasure;coding;forward-error-correction;fec;error-correction;parity;cauchy;galois;storage;simd;aot</PackageTags>
+    <PackageReleaseNotes>First release. See CHANGELOG.md.</PackageReleaseNotes>
+    <PackageProjectUrl>https://github.com/jchristn/ParityKit</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jchristn/ParityKit</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>logo.png</PackageIcon>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="..\..\assets\logo.png" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+
+</Project>
