@@ -135,6 +135,15 @@ The recovery figure includes allocating the recovered shards. Encoding takes lon
 Supported. The library uses no reflection or runtime code generation, and `src/Test.Aot` runs the whole test suite as a native AOT
 binary.
 
+## Try it
+
+`src/Test` is an interactive console. Split a text into shards, lose or damage some, and repair them, or do the same with a file on
+disk. Enter `?` for the commands.
+
+```bash
+dotnet run --project src/Test -c Release -f net10.0
+```
+
 ## Tests
 
 ```bash
